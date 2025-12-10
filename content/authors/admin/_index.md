@@ -1,20 +1,20 @@
 ---
 # Display name
-title: Alex Johnson
+title: YE Kangjie
 
 # Name pronunciation (optional)
-name_pronunciation: ''
+name_pronunciation: 'yekangjie'
 
 # Full name (for SEO)
-first_name: Alex
-last_name: Johnson
+first_name: Kangjie
+last_name: YE
 
 # Pronouns (optional)
-pronouns: he/him
+pronouns: 
 
 # Status emoji
 status:
-  icon: 🚀
+  icon: ⚙️
 
 # Is this the primary user of the site?
 superuser: true
@@ -23,35 +23,35 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Senior AI Research Scientist
+role: Undergraduate
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: Meta AI
-    url: https://ai.meta.com/
+  - name: School of Mechanical Engineering, Zhejiang University
+    url: 'https://zju.edu.cn/'
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
-    url: 'mailto:alex.johnson@meta.com'
+    url: 'mailto:yekangjie@zju.edu.com'
     label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/AlexAIResearch
+#   - icon: brands/x
+#     url: https://x.com/AlexAIResearch
   - icon: brands/github
-    url: https://github.com/alexjohnsonai
-  - icon: brands/linkedin
-    url: https://www.linkedin.com/in/alexjohnsonai/
+    url: https://github.com/hovnySiLenCe
+#   - icon: brands/linkedin
+    # url: https://www.linkedin.com/in/alexjohnsonai/
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=alexjohnson
   - icon: academicons/orcid
     url: https://orcid.org/0000-0002-1825-0097
 
 interests:
-  - Large Language Models
-  - Computer Vision
-  - Reinforcement Learning
-  - AI Ethics
+  - Multi-Agent Systems
+  - Distributed Control
+  - Corperative SLAM
+  - 3D Generation
 
 education:
   - area: PhD Computer Science (AI Focus)
@@ -169,4 +169,10 @@ awards:
       Recognized for contributions to scaling laws in deep learning.
 ---
 
-Alex Johnson is a Senior AI Research Scientist at Meta AI, where he leads groundbreaking work on large language models and multimodal systems. His research has been published in top conferences like NeurIPS and ICML, with over 10,000 citations. Alex is passionate about pushing the boundaries of AI while ensuring ethical development. Outside of work, he enjoys hiking in the Rockies, building custom PCs, and mentoring the next generation of AI talent.
+YE Kangjie is a highly accomplished Undergraduate Researcher and Engineer from Zhejiang University, specializing in the convergence of Multi-Agent Reinforcement Learning (MARL) and Advanced Robotics Systems Integration.
+
+His research is focused on developing adaptive cooperative-competitive strategies for dynamic multi-agent systems and pioneering Textile Hybrid Electronics for future soft robotics and wearable devices. This interdisciplinary work has already resulted in publications in prestigious journals, including an article In Press in Nature Communications (IF: 15.7) and a review in Research (IF: 10.9), achievements highly rare for an undergraduate.
+
+He excels at translating complex theories—from kinematic modeling and vision-based grasping (YOLOv8, GraspNet) to distributed control frameworks—into robust, real-world applications. This capability earned him the National Scholarship twice (Top 1.5%) and the First Prize in the China University Intelligent Robot Innovation Competition.
+
+He is passionate about pushing the boundaries of embodied AI and high-precision control in complex, dynamic environments. Outside of the lab, he enjoys building custom communication frameworks (such as his Python-based ROS-like system) and bridging the critical gap between theoretical algorithms and robust hardware mechanics.
